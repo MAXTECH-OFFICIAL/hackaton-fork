@@ -1,0 +1,15 @@
+from vanatoare_comori import low
+print("Bine ai venit la vanatoarea de comori!")
+print("Alege o dificultate: 1. usor, 2. mediu sau 3. greu")
+while True:
+    if input() == "1":
+        low()
+    elif input() == "2":
+        pass
+    elif input() == "3":
+        pass
+    print("Vrei sa mai joci o data? Scrie da / nu: ")
+    if input().lower() == "da":
+        continue
+    else:
+        break
