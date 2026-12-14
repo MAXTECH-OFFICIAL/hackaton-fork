@@ -17,9 +17,9 @@ while True:
             raspuns = input("Cat face?  ")
             corect = raspuns == "6"
         elif drum == "turn":
-            print("Coboara in adincuri")
-            raspuns = input("Subsol ")
-            corect = raspuns == "Subsol"
+                    print("Pe un biletel scrie, raspunde corect la intrebare ca sa primesti cheia: 5 * 2 = ?")
+                    raspuns = input("cat face?  ")
+                    corect = raspuns == "10"
         else:
             print("Nu exista drumul acesta asta!")
             corect = False
