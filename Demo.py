@@ -13,4 +13,5 @@ while True:
     if input().lower() == "da":
         continue
     else:
+        print("La revedere!")
         break
